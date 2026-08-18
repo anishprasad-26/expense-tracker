@@ -34,6 +34,7 @@ h2{
   font-family: Arial, Helvetica, sans-serif;
 }
 input{
+  color: #fff ;
   background-color: #1E222B;
   margin: 10px;
   padding: 8px;
@@ -83,7 +84,7 @@ button{
   color: #94A3B8;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.2rem;
-  margin-right: 10px;
+  margin-right: 70px;
 
 }
 li{
@@ -94,4 +95,11 @@ li{
 hr {
     border: none;
     border-top: 2px dashed hwb(221 16% 70%);
+    margin-bottom: 10px;
+}
+.total-display{
+   color: #94A3B8;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2rem;
+  margin-left: 195px;
 }

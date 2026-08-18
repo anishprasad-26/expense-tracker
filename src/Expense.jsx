@@ -31,9 +31,11 @@ export default function Expense(){
              return i !==index
         })
         setExpenses(updatedExpenses);
-
-
     }
+     const Total= expenses.reduce((prev,next)=>{
+        return prev + Number(next.amount);
+    },0)
+
 
     return(
         <div className="container">
@@ -61,7 +63,8 @@ export default function Expense(){
                                 <button className="delete-btn" onClick={()=> deleteTask(idx)}>Delete</button>
                             </li>);
                 })}
-            </ul>
+            </ul><hr/>
+            <span className="total-display">Total: ₹{Total}</span>
         </div>
     );
 
