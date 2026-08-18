@@ -57,8 +57,8 @@ button{
 .add-btn{
     cursor: pointer;
     background-color: #8B5CF6;
-    margin-bottom: 10px;
-    margin-left: 80px;
+    margin-bottom: 15px;
+    margin-left: 85px;
 }
 .add-btn:hover{
     background-color: #7C3AED
@@ -90,4 +90,8 @@ li{
   display: flex;
   align-items: center;
   margin: 10px;
+}
+hr {
+    border: none;
+    border-top: 2px dashed hwb(221 16% 70%);
 }
