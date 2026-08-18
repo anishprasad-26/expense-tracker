@@ -1,0 +1,93 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0F1115;
+}
+.container{
+  background-color: #171A21;
+  border: 1px solid #2A2F3A;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 50px;
+  height: 500px;
+  width: 600px;
+}
+h2{
+  color: #F1F5F9;
+  margin-top: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 3rem;
+}
+.desc{
+  color: #94A3B8;
+  font-size: 1.2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.amt{
+  color: #94A3B8;
+  font-size: 1.2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+input{
+  background-color: #1E222B;
+  margin: 10px;
+  padding: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid #2A2F3A;
+}
+.amount-box{
+  margin-left: 37px;
+}
+button{
+  color: #fff;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 7px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  border: none;
+}
+.add-btn{
+    cursor: pointer;
+    background-color: #8B5CF6;
+    margin-bottom: 10px;
+    margin-left: 80px;
+}
+.add-btn:hover{
+    background-color: #7C3AED
+}
+.delete-btn{
+  color: #fff;
+  cursor: pointer;
+  margin-right: 10px;
+  background-color: hsl(0, 81%, 52%)
+}
+.delete-btn:hover{
+  background-color: hsl(0, 81%, 42%)
+
+}
+.item-description{
+  color: #94A3B8;
+  flex :1;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2rem;
+}
+.amount-description{
+  color: #94A3B8;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2rem;
+  margin-right: 10px;
+
+}
+li{
+  display: flex;
+  align-items: center;
+  margin: 10px;
+}
