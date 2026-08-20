@@ -103,3 +103,14 @@ hr {
   font-size: 1.2rem;
   margin-left: 195px;
 }
+ul{
+  max-height: 200px;
+  overflow-y: auto;
+}
+ul::-webkit-scrollbar-thumb{
+  background: #44445a;
+  border-radius: 10px;
+}
+ul::-webkit-scrollbar-thumb:hover{
+  background: #66667d;
+}
