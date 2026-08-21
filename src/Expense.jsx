@@ -1,8 +1,15 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 export default function Expense(){
 
     const[expense, setExpense]=useState({description:"",amount:""})
-    const[expenses,setExpenses]=useState([])
+    const[expenses,setExpenses]=useState(()=>{
+        const savedExpenses= localStorage.getItem("expenses")
+        return JSON.parse(savedExpenses);
+    })
+
+    useEffect(()=>{
+        localStorage.setItem("expenses", JSON.stringify(expenses))
+    },[expenses])
 
     function handleDescription(evt){
         setExpense({...expense,description:evt.target.value})
