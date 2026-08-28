@@ -4,7 +4,7 @@ export default function Expense(){
     const[expense, setExpense]=useState({description:"",amount:""})
     const[expenses,setExpenses]=useState(()=>{
         const savedExpenses= localStorage.getItem("expenses")
-        return JSON.parse(savedExpenses);
+        return savedExpenses ? JSON.parse(savedExpenses) : [];
     })
 
     useEffect(()=>{
